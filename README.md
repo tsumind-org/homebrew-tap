@@ -35,5 +35,5 @@ CI từ chối nếu tệp cũ, `cap-nhat` sinh lại cùng commit cập nhật 
 
 Repo này (cask, `catalog.json`, công cụ): [Apache-2.0](LICENSE). Bản phân phối lại phải giữ `NOTICE` (điều 4(d)).
 Mỗi ứng dụng giữ giấy phép của sản phẩm gốc. Tên và logo tsudev là nhãn hiệu, không nằm trong giấy phép: xem
-[TRADEMARKS.md](https://github.com/tsumind-org/tsumind/blob/main/TRADEMARKS.md). PR chạm `LICENSE`, `NOTICE` hoặc xoá dòng
+[TRADEMARKS.md](https://github.com/tsudev-org/tsudev/blob/main/TRADEMARKS.md). PR chạm `LICENSE`, `NOTICE` hoặc xoá dòng
 bản quyền cần chủ sở hữu phê duyệt (check `Bảo vệ bản quyền`, xem `AGENTS.md`).
