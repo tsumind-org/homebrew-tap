@@ -2,8 +2,8 @@
  "schema": 1,
  "channel": "homebrew",
  "tap": {
-  "name": "tsudev-org/tap",
-  "url": "https://github.com/tsudev-org/homebrew-tap"
+  "name": "tsumind-org/tap",
+  "url": "https://github.com/tsumind-org/homebrew-tap"
  },
  "setup": [],
  "packages": [
@@ -19,8 +19,8 @@
    "minMacos": "12",
    "commands": [],
    "replacedBy": null,
-   "install": "brew install --cask tsudev-org/tap/lotus-share",
-   "installFull": "brew install --cask tsudev-org/tap/lotus-share"
+   "install": "brew install --cask tsumind-org/tap/lotus-share",
+   "installFull": "brew install --cask tsumind-org/tap/lotus-share"
   },
   {
    "name": "tsudev-files",
@@ -38,8 +38,8 @@
     "tsudev-files"
    ],
    "replacedBy": null,
-   "install": "brew install --cask tsudev-org/tap/tsudev-files",
-   "installFull": "brew install --cask tsudev-org/tap/tsudev-files"
+   "install": "brew install --cask tsumind-org/tap/tsudev-files",
+   "installFull": "brew install --cask tsumind-org/tap/tsudev-files"
   },
   {
    "name": "tsudev-lotus",
@@ -53,8 +53,8 @@
    "minMacos": "12",
    "commands": [],
    "replacedBy": "lotus-share",
-   "install": "brew install --cask tsudev-org/tap/tsudev-lotus",
-   "installFull": "brew install --cask tsudev-org/tap/tsudev-lotus"
+   "install": "brew install --cask tsumind-org/tap/tsudev-lotus",
+   "installFull": "brew install --cask tsumind-org/tap/tsudev-lotus"
   },
   {
    "name": "tsudev-sound-db",
@@ -68,8 +68,8 @@
    "minMacos": "12",
    "commands": [],
    "replacedBy": null,
-   "install": "brew install --cask tsudev-org/tap/tsudev-sound-db",
-   "installFull": "brew install --cask tsudev-org/tap/tsudev-sound-db"
+   "install": "brew install --cask tsumind-org/tap/tsudev-sound-db",
+   "installFull": "brew install --cask tsumind-org/tap/tsudev-sound-db"
   }
  ]
 }

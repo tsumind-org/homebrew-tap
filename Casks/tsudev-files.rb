@@ -5,7 +5,7 @@ cask "tsudev-files" do
   sha256 arm:   "c5de5ad2b1cba52764bcd407708372604a679b815c3b8ef9acc6b4caf306ea52",
          intel: "a6b1f62fd95ee48f5e8bee98e5a0774b01f25f6e3de41c229a7d3a6e3e2c09d1"
 
-  url "https://github.com/tsudev-org/tsufiles/releases/download/v#{version}/tsudev-files-#{version}-osx-#{arch}.tar.gz"
+  url "https://github.com/tsumind-org/tsufiles/releases/download/v#{version}/tsudev-files-#{version}-osx-#{arch}.tar.gz"
   name "TsuFiles"
   desc "Chuyen doi tep ngoai tuyen 260+ dinh dang - ban Viet hoa cua Filee"
   homepage "https://files.tsudev.com/"

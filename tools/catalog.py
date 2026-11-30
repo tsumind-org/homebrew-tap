@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 GOC = Path(__file__).resolve().parent.parent
-TAP = "tsudev-org/tap"
+TAP = "tsumind-org/tap"
 MACOS = {"monterey": "12", "ventura": "13", "sonoma": "14", "sequoia": "15", "tahoe": "26"}
 
 
@@ -58,7 +58,7 @@ def build() -> dict:
     return {
         "schema": 1,
         "channel": "homebrew",
-        "tap": {"name": TAP, "url": "https://github.com/tsudev-org/homebrew-tap"},
+        "tap": {"name": TAP, "url": "https://github.com/tsumind-org/homebrew-tap"},
         "setup": [],
         "packages": pkgs,
     }

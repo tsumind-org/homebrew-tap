@@ -2,7 +2,7 @@ cask "tsudev-sound-db" do
   version "26.11.2501"
   sha256 "8016d2dc38b4b88624c5f503b15cccfc46bfa8ab0a4c2d8e11639cfcc25ecaf7"
 
-  url "https://github.com/tsudev-org/sound-db/releases/download/v#{version}/sound-db_#{version}_universal-macos.zip"
+  url "https://github.com/tsumind-org/sound-db/releases/download/v#{version}/sound-db_#{version}_universal-macos.zip"
   name "Sound Db"
   desc "May do am thanh chinh xac: dB, pho FFT, dai octave, cao do"
   homepage "https://sound.tsudev.com/"

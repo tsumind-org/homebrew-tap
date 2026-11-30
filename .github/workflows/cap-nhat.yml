@@ -27,13 +27,13 @@ jobs:
           set -euo pipefail
           python3 tools/cap-nhat.py
           if git diff --quiet Casks; then exit 0; fi
-          brew tap-new --no-git tsudev-org/local-test
-          tap="$(brew --repository)/Library/Taps/tsudev-org/homebrew-local-test"
+          brew tap-new --no-git tsumind-org/local-test
+          tap="$(brew --repository)/Library/Taps/tsumind-org/homebrew-local-test"
           mkdir -p "$tap/Casks" && cp Casks/*.rb "$tap/Casks/"
           for f in $(git diff --name-only Casks); do
             c="$(basename "$f" .rb)"
-            brew install --cask "tsudev-org/local-test/$c"
-            brew uninstall --cask "tsudev-org/local-test/$c"
+            brew install --cask "tsumind-org/local-test/$c"
+            brew uninstall --cask "tsumind-org/local-test/$c"
           done
           git config user.name 'tsudev-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
