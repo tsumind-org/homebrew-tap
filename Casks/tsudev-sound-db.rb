@@ -1,6 +1,6 @@
 cask "tsudev-sound-db" do
-  version "26.11.2501"
-  sha256 "8016d2dc38b4b88624c5f503b15cccfc46bfa8ab0a4c2d8e11639cfcc25ecaf7"
+  version "26.12.0101"
+  sha256 "4bd1f2b916bbefe51ac51cedc0fd10b98060ff1895e41d18227175ed5d8182e2"
 
   url "https://github.com/tsumind-org/sound-db/releases/download/v#{version}/sound-db_#{version}_universal-macos.zip"
   name "Sound Db"
