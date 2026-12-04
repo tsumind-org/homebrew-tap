@@ -1,24 +1,29 @@
-# Homebrew tap chính thức của tsudev
+# Homebrew tap chính thức của TsuMIND
 
-Cài các app [tsudev](https://tsudev.com) trên macOS bằng [Homebrew](https://brew.sh).
+Cài các app [TsuMIND](https://tsumind.com) trên macOS bằng [Homebrew](https://brew.sh).
+
+> **Tạm dừng phát triển bản macOS** (ADR-0009 của bộ quy ước, 02/12/2026): hệ đang làm Windows rồi Android trước.
+> Các cask dưới đây giữ bản đã phát hành và vẫn cài được, nhưng có thể không nhận bản mới cho tới khi macOS mở lại.
 
 ```bash
-brew install --cask tsumind-org/tap/tsudev-files
+brew install --cask tsumind-org/tap/tsufiles
 brew install --cask tsumind-org/tap/lotus-share
+brew install --cask tsumind-org/tap/sound-db
 ```
 
 | Cask | Sản phẩm | Ghi chú |
 | --- | --- | --- |
-| `tsudev-files` | [tsudev Files](https://files.tsudev.com) - chuyển đổi tệp ngoại tuyến 260+ định dạng | Apple Silicon và Intel; kèm lệnh `tsudev-files` |
-| `lotus-share` | [Lotus Share](https://lotus.tsudev.com) - gửi tệp trong mạng nội bộ, không cần Internet | macOS 12 trở lên. Tên cũ `tsudev-lotus` (đã deprecate) vẫn nhận bản mới khi `brew upgrade`, nên chuyển: `brew uninstall --cask tsudev-lotus && brew install --cask tsumind-org/tap/lotus-share` |
+| `tsufiles` | [TsuFiles](https://files.tsumind.com) - chuyển đổi tệp ngoại tuyến 260+ định dạng | Apple Silicon và Intel; kèm lệnh `tsufiles`. Giữ ở 2.4.1-vn.1 |
+| `lotus-share` | [Lotus Share](https://lotus.tsumind.com) - gửi tệp trong mạng nội bộ, không cần Internet | macOS 12 trở lên |
+| `sound-db` | Sound Db - máy đo âm thanh: dB, phổ FFT, dải octave, cao độ | macOS 12 trở lên |
 
 Cập nhật: `brew upgrade --cask`. Gỡ: `brew uninstall --cask <tên>`.
 
 ## Danh mục máy đọc
 
-[`catalog.json`](catalog.json) (schema 1, cùng dạng `https://pkg.tsudev.com/catalog.json`) liệt kê mọi cask trong
+[`catalog.json`](catalog.json) (schema 1, cùng dạng với `catalog.json` của kho gói Linux) liệt kê mọi cask trong
 tap: phiên bản, kiến trúc, macOS tối thiểu, lệnh đi kèm, cask thay thế khi đổi tên (`replacedBy`), lệnh cài.
-Website `*.tsudev.com` và `install.sh` của tsudev.com đọc tệp này lúc build qua
+Website `*.tsumind.com` và `install.sh` của tsumind.com đọc tệp này lúc build qua
 `https://raw.githubusercontent.com/tsumind-org/homebrew-tap/main/catalog.json`. Sinh bằng `python3 tools/catalog.py`;
 CI từ chối nếu tệp cũ, `cap-nhat` sinh lại cùng commit cập nhật cask.
 
@@ -29,7 +34,7 @@ CI từ chối nếu tệp cũ, `cap-nhat` sinh lại cùng commit cập nhật 
 - Workflow `cap-nhat` kiểm Release mới mỗi 6 giờ và **cài thử thật** trên macOS trước khi đẩy lên.
 - App chưa được Apple công chứng (notarize): lần mở đầu macOS có thể cảnh báo. Kiểm nguồn gốc bằng
   `gh attestation verify` hoặc mã băm trong Release.
-- Quy ước đóng gói: [`tsudev-standards/docs/PACKAGING.md`](https://github.com/tsumind-org/tsumind-standards/blob/main/docs/PACKAGING.md).
+- Quy ước đóng gói: [`tsumind-standards/docs/PACKAGING.md`](https://github.com/tsumind-org/tsumind-standards/blob/main/docs/PACKAGING.md).
 
 ## Giấy phép
 

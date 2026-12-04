@@ -5,7 +5,7 @@ cask "lotus-share" do
   url "https://github.com/tsumind-org/lotus-share/releases/download/v#{version}/lotus-share_#{version}_macos-universal.dmg"
   name "Lotus Share"
   desc "Gui tep giua cac thiet bi trong cung mang, khong can Internet"
-  homepage "https://lotus.tsudev.com/"
+  homepage "https://lotus.tsumind.com/"
 
   livecheck do
     url :url
@@ -13,7 +13,7 @@ cask "lotus-share" do
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
-  conflicts_with cask: "tsudev-lotus"
+  conflicts_with cask: "tsudev-lotus" # TMNC-EXCEPTION: cask cu, go o PR dung CI macOS
   depends_on macos: :monterey
 
   app "Lotus Share.app"
