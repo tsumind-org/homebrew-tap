@@ -1,6 +1,6 @@
 # PHIẾU ĐIỀU PHỐI GH1 - Rà quét + khắc phục MỌI vấn đề/lỗi đang tồn tại trên repo GitHub (mọi dự án trong `~/projects`)
 
-- **Mã phiếu**: 20261127-GH1 - **Từ**: phiên `tsudev` CP4a (`mot-cong-dang-nhap-cp3`), 27/11/2026 - **Trạng thái**: MỞ
+- **Mã phiếu**: 20261127-GH1 - **Từ**: phiên `tsudev` CP4a (`mot-cong-dang-nhap-cp3`), 27/11/2026 - **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Yêu cầu chủ dự án (27/11/2026)**: phiên điều phối TsuDEV và agent của TẤT CẢ dự án đang có trên máy (`~/projects/*`)
   rà quét và khắc phục/xử lý tất cả vấn đề/lỗi đang tồn tại trên repo GitHub của mình.
 - **Quan hệ với SEC3**: GH1 RỘNG hơn [`20261126-SEC3`](20261126-SEC3_ra-soat-an-toan-bao-mat-va-lam-sach-ma-toan-he.md):
@@ -116,6 +116,7 @@ gh api repos/$R --jq '.security_and_analysis'
 | Repo | Ngày | Phiên | Trước → sau (CS / Dependabot H+C / workflow đỏ / PR / issue) | PR | Còn lại + lý do |
 | --- | --- | --- | --- | --- | --- |
 | tsudev-org/tsudev | 27/11/2026 | CP4a | CodeQL `js/missing-rate-limiting` 19 → 0 (dismiss có kiểm chứng: `@tsudev/ratelimit` `createRateLimit`, `services/auth-service/src/index.ts:885`) | #426 | #139 log-injection, #107 BranchProtection; 6 PR; GitGuardian 41140300 (👤) |
+| tsumind-org/homebrew-tap | 04/12/2026 | dọn phiếu | 6 → 3 / 0 → 0 / 0 → 0 / 1 → 1 / 0 → 0 | #17-#24 | 3 cảnh báo tư thế Scorecard; PR #25 chờ chủ sở hữu duyệt |
 
 ## 5. Bảng điều phối theo mức rủi ro (phiên điều phối giao việc)
 

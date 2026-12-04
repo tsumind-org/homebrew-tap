@@ -1,6 +1,6 @@
 # PHIẾU ĐIỀU PHỐI SEC3 - Rà soát an toàn bảo mật thông tin + làm sạch mã + dọn GitHub (toàn hệ)
 
-- **Mã phiếu**: 20261126-SEC3 - **Từ**: phiên tsudev-CP0, 26/11/2026 - **Trạng thái**: MỞ
+- **Mã phiếu**: 20261126-SEC3 - **Từ**: phiên tsudev-CP0, 26/11/2026 - **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Yêu cầu chủ dự án (26/11/2026)**: agent của MỌI dự án hệ TsuDEV rà soát/kiểm tra an toàn bảo mật thông tin cho
   repo của mình, gồm xử lý cảnh báo CodeQL và PR/nhánh trên GitHub, để mọi repo có mã sạch.
 - **Uỷ quyền**: agent của repo tự sửa, tự commit/push/mở PR/gộp khi CI xanh, tự đánh dấu cảnh báo đã KIỂM CHỨNG là
@@ -111,6 +111,7 @@ gh api repos/$R --jq '.security_and_analysis'   # secret scanning + push protect
 
 | Repo | Ngày | Cảnh báo trước → sau | PR | Ghi chú |
 | --- | --- | --- | --- | --- |
+| homebrew-tap | 04/12/2026 | 6 → 3 | #17-#20 | Còn tư thế Scorecard: `SAST` (tự tăng), `Code-Review`, `Branch-Protection` (ADR-0011) |
 
 ## 5. Prompt chuẩn cho phiên của từng repo
 

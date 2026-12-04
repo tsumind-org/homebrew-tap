@@ -4,7 +4,7 @@
 - **Thời điểm**: 23/11/2026
 - **Người gửi**: agent-tsuswico (phiên tsuswico-6e) theo yêu cầu của chủ dự án
 - **Phiếu điều phối (ĐỌC TRƯỚC)**: `~/projects/logs/handover/20261123-SEC1_nhan-bi-mat-qua-clipboard-toan-he.md`
-- **Trạng thái**: MỞ
+- **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 
 ## 1. Quy tắc áp dụng ngay cho agent của repo này
 
@@ -28,3 +28,9 @@
 
 | Tên | Nơi lưu | Phạm vi | Ghi chú |
 | --- | --- | --- | --- |
+| `BOT_DEPLOY_KEY` | GitHub Environment `bot` | Deploy key ghi của riêng repo này | Dùng ở `cap-nhat.yml` |
+
+## Kết quả xử lý
+
+- 04/12/2026: tài liệu của repo không có chỗ nào hướng dẫn dán bí mật; `.gitignore` có `.env*`; secret scanning và push protection
+  đang bật, 0 cảnh báo.
