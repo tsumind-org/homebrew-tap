@@ -35,9 +35,10 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 
 ## Phase HH - Kế hoạch huy hiệu (phiếu HH1, HD4R)
 
-- [ ] `## Kế hoạch huy hiệu` theo `CERTIFICATION.md` mục 3: C1 OpenSSF (repo Public), C10/C11 `không áp dụng: có phí`, mã cho nền tảng
-      đang dừng ⇒ không lập hồ sơ mới.
-- [ ] Hồ sơ `docs/certification/openssf-best-practices.{json,md}`, chạy thử `bp-wsl.cjs` (chưa nộp nếu chưa có ủy quyền đúng repo).
+- [x] `## Kế hoạch huy hiệu` theo `CERTIFICATION.md` mục 3 (cuối tệp này).
+- [x] Hồ sơ `docs/certification/openssf-best-practices.{json,md}`; bổ sung `CONTRIBUTING.md`, `CHANGELOG.md`, phần tiếng Anh của README;
+      `ruff` 0 cảnh báo. Tạo hồ sơ 17470, điền thử bằng `bp-wsl.cjs` đạt 100% (04/12/2026).
+- [ ] [OWNER] Ủy quyền nộp hồ sơ 17470 ⇒ agent chạy `fill 17470 ... --submit`, gắn huy hiệu vào README.
 
 ## Phase RQ - Rà quét sâu bảo mật (phiếu RQ1)
 
@@ -51,3 +52,16 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 ## Phase DUY - Nâng cổng bản quyền lên bản chuẩn (phiếu DUY1R)
 
 - [ ] PR riêng chép `.standards/templates/ban-quyen/*`, thêm `doi_ten_duoc_phep`; chủ dự án duyệt. Không gộp với việc khác.
+
+## Kế hoạch huy hiệu
+
+| Mã | Huy hiệu | Trạng thái | Hồ sơ | Hạn | Người làm |
+| --- | --- | --- | --- | --- | --- |
+| C1 | OpenSSF Best Practices | đang soạn (id 17470, điền thử 100%, chưa nộp) | `docs/certification/openssf-best-practices.md` | 10/12/2026 | agent, 👤 ủy quyền nộp |
+| C2 | OpenSSF Scorecard | đang chạy (`scorecard.yml`) | `docs/THREAT_MODEL.md` mục 3 | theo lịch | agent |
+| C3 | Chữ ký bản phát hành | không áp dụng: repo không có Release | - | - | - |
+| C9 | Search Console + Bing | không áp dụng: repo không có website riêng | - | - | - |
+| C10 | Nhãn hiệu | không áp dụng: có phí (nguyên tắc chi phí 0) | - | - | - |
+| C11 | Quyền tác giả | không áp dụng: có phí (nguyên tắc chi phí 0) | - | - | - |
+
+C4-C8 dành cho app Windows và Android nên không áp dụng cho tap này. Nền tảng đang dừng (ADR-0009) không lập hồ sơ mới.

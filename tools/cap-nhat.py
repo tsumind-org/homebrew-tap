@@ -6,7 +6,13 @@ Chay: python3 tools/cap-nhat.py  (can GH_TOKEN de tranh gioi han API).
 
 TsuFiles (cask `tsufiles`) dong bang o 2.4.1-vn.1 (phieu MAC0, tsufiles ADR-0005): khong cap nhat o day.
 """
-import hashlib, json, os, re, sys, urllib.error, urllib.request
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
 
 # (cac tep cask, repo Release, ham ten tep macOS theo phien ban, tep SHA256SUMS cua Release)
 CASKS = [
@@ -61,7 +67,8 @@ def main():
         ten = ten_tep(v)
         h = None
         for path in paths:
-            s = open(path, encoding="utf-8").read()
+            with open(path, encoding="utf-8") as f:
+                s = f.read()
             cu = re.search(r'version "([^"]+)"', s).group(1)
             if v == cu:
                 continue
