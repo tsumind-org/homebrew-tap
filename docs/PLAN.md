@@ -33,7 +33,7 @@ Bước 2 - PR cần chủ sở hữu duyệt (chạm `.github/workflows/`, `NOT
 Bước 3 - khi host mới chạy (`200`):
 
 - [x] `pkg.tsumind.com`: đổi docstring `tools/catalog.py` (04/12/2026).
-- [ ] `sound.tsumind.com` (chưa chạy 04/12/2026): homepage `sound-db` → `https://sound.tsumind.com/`; chạy lại `tools/catalog.py`; bỏ dòng allowlist.
+- [ ] `sound.tsumind.com` (chưa chạy 04/12/2026; chờ XD-0002 ở `sound-db`): homepage `sound-db` → `https://sound.tsumind.com/`; chạy lại `tools/catalog.py`; bỏ dòng allowlist.
 
 Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh` không còn mục 5g; README, catalog không còn tên cũ ngoài 21.2.
 
