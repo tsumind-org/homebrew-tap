@@ -55,7 +55,7 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 
 ## Phase DUY - Nâng cổng bản quyền lên bản chuẩn (phiếu DUY1R)
 
-- [ ] PR riêng chép `.standards/templates/ban-quyen/*`, thêm `doi_ten_duoc_phep`; chủ dự án duyệt. Không gộp với việc khác.
+- [x] PR riêng chép `.standards/templates/ban-quyen/*`, thêm `doi_ten_duoc_phep`; chủ dự án duyệt. Không gộp với việc khác (PR #25).
 
 ## Kế hoạch huy hiệu
 

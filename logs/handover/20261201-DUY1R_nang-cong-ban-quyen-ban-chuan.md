@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261201-DUY1R
 - **Từ**: phiên điều phối `tsumind-standards` (projects-40) - **Đến**: phiên repo `homebrew-tap`
 - **Thời điểm**: 01/12/2026
-- **Trạng thái**: MỞ - làm SAU khi bộ quy ước `v10.9.0` phát hành
+- **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Nguồn**: ADR-0001 `docs/adr/0001-cong-ban-quyen-mien-tru-doi-ten.md`, `templates/ban-quyen/README.md`, `SECURITY_BASELINE.md` 12.5,
   `AGENT_PROTOCOL.md` 6.2 (bộ quy ước `v10.9.0`)
 
@@ -15,12 +15,12 @@ duyệt; LICENSE/NOTICE/chính cổng/cấu hình/workflow cổng không bao gi�
 
 ## 2. Việc
 
-- [ ] `sync-standards.sh --ref v10.9.0` (PR đồng bộ riêng, giữ đúng thủ tục B0 của repo).
-- [ ] PR riêng "nâng cổng bản quyền" (chủ dự án duyệt MỘT lần - cổng tự bảo vệ, đúng thiết kế):
+- [x] `sync-standards.sh --ref v10.9.0` (PR đồng bộ riêng, giữ đúng thủ tục B0 của repo).
+- [x] PR riêng "nâng cổng bản quyền" (chủ dự án duyệt MỘT lần - cổng tự bảo vệ, đúng thiết kế):
       chép nguyên văn `.standards/templates/ban-quyen/{bao-ve-ban-quyen.mjs,bao-ve-ban-quyen.test.mjs}` → `scripts/`,
       `{bao-ve-ban-quyen.yml,bao-ve-ban-quyen-tu-kiem.yml}` → `.github/workflows/`; thêm khoá `doi_ten_duoc_phep` vào
       `config/ban-quyen.json` theo `ban-quyen.example.json` (GIỮ NGUYÊN `duong_dan_bao_ve`/`dau_hieu_bao_ve` riêng của repo).
-- [ ] `node --test scripts/bao-ve-ban-quyen.test.mjs` đạt; `check-standards.sh` mục 5d "khớp bản chuẩn".
+- [x] `node --test scripts/bao-ve-ban-quyen.test.mjs` đạt; `check-standards.sh` mục 5d "khớp bản chuẩn".
 
 ## 3. Ràng buộc
 
@@ -29,3 +29,7 @@ duyệt; LICENSE/NOTICE/chính cổng/cấu hình/workflow cổng không bao gi�
 - Bảng `doi_ten_duoc_phep` chỉ chứa cặp đổi tên đã có quyết định (D-18/D-19); thêm cặp mới = PR riêng, chủ dự án duyệt.
 - Không in token; `GH_TOKEN=$(gh auth token --user tsudev-tsudev) <lệnh>` (nhãn này = tài khoản `tsumind-tsudev`).
 - PR cần duyệt: ghi vào `logs/STATE.md` mục [OWNER] (hàng đợi), báo một lần cuối phiên.
+
+## Kết quả xử lý
+
+- 04/12/2026: PR #25 đã gộp sau khi chủ sở hữu duyệt; 27 test của cổng đạt, `check-standards.sh` mục 5d khớp bản chuẩn.
