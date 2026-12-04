@@ -36,8 +36,16 @@ def sums(url):
     return out
 
 
+# Phien ban va ma bam duoc chen vao tep Ruby cua cask: chi nhan ky tu an toan (chong chen ma qua tag Release).
+PHIEN_BAN = re.compile(r"[0-9][0-9A-Za-z.\-]{0,63}")
+MA_BAM = re.compile(r"[0-9a-f]{64}")
+
+
 def latest(repo):
-    return json.loads(get(f"https://api.github.com/repos/tsumind-org/{repo}/releases/latest"))["tag_name"].lstrip("v")
+    v = json.loads(get(f"https://api.github.com/repos/tsumind-org/{repo}/releases/latest"))["tag_name"].lstrip("v")
+    if not PHIEN_BAN.fullmatch(v):
+        sys.exit(f"{repo}: tag Release khong hop le, tu choi: {v[:80]!r}")
+    return v
 
 
 def kiem(url, h):
@@ -66,6 +74,8 @@ def main():
                 if not h:
                     print(f"{repo} {v}: Release khong co {ten} (macOS tam dung?) - bo qua")
                     break
+                if not MA_BAM.fullmatch(h):
+                    sys.exit(f"{repo} {v}: ma bam trong {tep_sums} khong hop le")
                 kiem(f"{base}/{ten}", h)
             s = s.replace(f'version "{cu}"', f'version "{v}"')
             s = re.sub(r'sha256 "[0-9a-f]{64}"', f'sha256 "{h}"', s)
