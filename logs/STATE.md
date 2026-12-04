@@ -4,11 +4,12 @@
 
 ## Chờ chủ dự án
 
-- [OWNER] Duyệt PR #18 (Phase TM bước 2: workflow, NOTICE, nhãn hiệu) bằng `nguyentrangtinhsu`.
+- [OWNER] Duyệt bằng `nguyentrangtinhsu`, theo thứ tự: PR #18 (Phase TM bước 2: workflow, NOTICE, nhãn hiệu), rồi PR #19 (nâng action
+  MAJOR, xếp chồng trên #18).
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM bước 2 (sau khi PR bước 1 gộp) - xem `docs/PLAN.md`.
+- [ ] Phase TM bước 2: PR #18 đã sẵn sàng, chờ chủ sở hữu duyệt.
 - [ ] Phase TM bước 3 khi `sound.tsumind.com`, `pkg.tsumind.com` trả `200`.
 - [ ] Phase HH, DUY.
 - [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, TM7, TMD1.
@@ -22,12 +23,9 @@
 
 - 04/12/2026 - PR #20, làn A, đã rà: toàn diff (cap-nhat.py lọc phiên bản, test, THREAT_MODEL); gộp khi mọi check xanh. Dismiss
   Scorecard #7 Maintained, #5 Fuzzing theo THREAT_MODEL mục 3.
-<<<<<<< HEAD
-- 04/12/2026 - PR #17, làn B, đã rà: toàn diff, không chạm workflow/permissions/bí mật; `.standards` khớp byte 13.28.0; gộp khi mọi check xanh.
-=======
 - 04/12/2026 - Phase RQ: kiểm kê sạch (0 đỏ/Dependabot/secret/gitleaks/tsuguard); THREAT_MODEL; lọc phiên bản trong `cap-nhat.py`
   chống chèn mã vào cask; PR Dependabot #15 thay bằng #19.
->>>>>>> origin/main
+- 04/12/2026 - PR #17, làn B, đã rà: toàn diff, không chạm workflow/permissions/bí mật; `.standards` khớp byte 13.28.0; gộp khi mọi check xanh.
 - 04/12/2026 - Phase TM bước 1: sync `13.28.0`, cask `tsufiles`/`sound-db`, homepage `*.tsumind.com`, đóng băng TsuFiles (MAC0),
   `cap-nhat.py` bỏ qua Release không có tệp macOS, cổng tên `NAMING_LEGACY=full NAMING_STRICT=1` đạt.
 
