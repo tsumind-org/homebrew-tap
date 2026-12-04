@@ -243,7 +243,7 @@
     ],
     "static_analysis": [
       "Met",
-      "CodeQL default setup (Python, Ruby, JavaScript, GitHub Actions): https://github.com/tsumind-org/homebrew-tap/security/code-scanning"
+      "CodeQL default setup (Python, Ruby, JavaScript, GitHub Actions): https://github.com/tsumind-org/homebrew-tap/actions/workflows/github-code-scanning/codeql"
     ],
     "static_analysis_common_vulnerabilities": [
       "Met",
