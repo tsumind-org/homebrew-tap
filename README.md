@@ -1,5 +1,7 @@
 # Homebrew tap chính thức của TsuMIND
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17470/badge)](https://www.bestpractices.dev/projects/17470)
+
 Cài các app [TsuMIND](https://tsumind.com) trên macOS bằng [Homebrew](https://brew.sh).
 
 _English: the official Homebrew tap for TsuMIND apps on macOS. Install with `brew install --cask tsumind-org/tap/<cask>`; every cask pins

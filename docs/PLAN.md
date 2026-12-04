@@ -38,7 +38,7 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 - [x] `## Kế hoạch huy hiệu` theo `CERTIFICATION.md` mục 3 (cuối tệp này).
 - [x] Hồ sơ `docs/certification/openssf-best-practices.{json,md}`; bổ sung `CONTRIBUTING.md`, `CHANGELOG.md`, phần tiếng Anh của README;
       `ruff` 0 cảnh báo. Tạo hồ sơ 17470, điền thử bằng `bp-wsl.cjs` đạt 100% (04/12/2026).
-- [ ] [OWNER] Ủy quyền nộp hồ sơ 17470 ⇒ agent chạy `fill 17470 ... --submit`, gắn huy hiệu vào README.
+- [x] Nộp hồ sơ 17470 (04/12/2026): đạt `passing` 100%; huy hiệu đã gắn vào README.
 
 ## Phase RQ - Rà quét sâu bảo mật (phiếu RQ1)
 
@@ -57,7 +57,7 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 
 | Mã | Huy hiệu | Trạng thái | Hồ sơ | Hạn | Người làm |
 | --- | --- | --- | --- | --- | --- |
-| C1 | OpenSSF Best Practices | đang soạn (id 17470, điền thử 100%, chưa nộp) | `docs/certification/openssf-best-practices.md` | 10/12/2026 | agent, 👤 ủy quyền nộp |
+| C1 | OpenSSF Best Practices | đạt passing (17470) ⇒ silver | `docs/certification/openssf-best-practices.md` | 31/03/2027 | agent |
 | C2 | OpenSSF Scorecard | đang chạy (`scorecard.yml`) | `docs/THREAT_MODEL.md` mục 3 | theo lịch | agent |
 | C3 | Chữ ký bản phát hành | không áp dụng: repo không có Release | - | - | - |
 | C9 | Search Console + Bing | không áp dụng: repo không có website riêng | - | - | - |
