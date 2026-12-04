@@ -4,15 +4,13 @@
 
 ## Chờ chủ dự án
 
-- [OWNER] Duyệt bằng `nguyentrangtinhsu`, theo thứ tự: PR #18 (Phase TM bước 2: workflow, NOTICE, nhãn hiệu), rồi PR #19 (nâng action
-  MAJOR, xếp chồng trên #18).
+- (không có)
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM bước 2: PR #18 đã sẵn sàng, chờ chủ sở hữu duyệt.
-- [ ] Phase TM bước 3 khi `sound.tsumind.com`, `pkg.tsumind.com` trả `200`.
-- [ ] Phase HH, DUY.
-- [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, TM7, TMD1.
+- [ ] Phase DUY - nâng cổng bản quyền (chuẩn bị PR; chủ sở hữu duyệt).
+- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200`.
+- [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R.
 
 ## Đang thực hiện
 
@@ -21,6 +19,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - PR #18 và #19, làn B, đã rà: toàn diff, không nới `permissions`/`secrets`/trigger, không thêm action mới; bản gộp thử đạt mọi
+  cổng. Chủ sở hữu duyệt đúng commit đầu PR. Phase TM bước 2 xong; đóng HD-0007, TM7, TMD1.
 - 04/12/2026 - PR #20, làn A, đã rà: toàn diff (cap-nhat.py lọc phiên bản, test, THREAT_MODEL); gộp khi mọi check xanh. Dismiss
   Scorecard #7 Maintained, #5 Fuzzing theo THREAT_MODEL mục 3.
 - 04/12/2026 - Phase RQ: kiểm kê sạch (0 đỏ/Dependabot/secret/gitleaks/tsuguard); THREAT_MODEL; lọc phiên bản trong `cap-nhat.py`

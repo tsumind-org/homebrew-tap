@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261130-TM7-homebrew-tap
 - **Từ**: phiên điều phối `tsudev-standards` (lane B `TM-B-phieu-repo`, phiếu gốc `20261130-TM7R`) - **Đến**: phiên agent của repo `homebrew-tap`
 - **Thời điểm**: 02:41 30/11/2026
-- **Trạng thái**: MỞ
+- **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Phiên bản phiếu**: 3 (30/11/2026, theo D-14..D-18; thay bản 1-2 cùng ngày)
 - **Nhánh git**: tự tạo `chore/tm7-doi-ten-tsumind` từ `main` (một PR riêng, không trộn tính năng)
 
@@ -127,7 +127,10 @@ Phân loại repo: **kho gói Homebrew**.
 
 ## 7. Kết quả xử lý (agent repo `homebrew-tap` điền)
 
--
+- **Đã làm** (PR #17, #18, 04/12/2026): đổi cask, tài liệu, liên kết và workflow sang TsuMIND; cổng tên `NAMING_LEGACY=full NAMING_STRICT=1`
+  đạt và chạy trong CI. `NOTICE` giữ dòng cũ theo `NAMING_CONVENTION.md` mục 21.2.
+- **Không áp dụng**: B5 (không có giao diện), B8 và B10 (định danh app, updater thuộc repo sản phẩm).
+- **Còn theo dõi** ở `docs/PLAN.md`: `sound.tsumind.com` chưa chạy (Phase TM bước 3); chú thích cổng bản quyền (Phase DUY).
 
 ---
 
