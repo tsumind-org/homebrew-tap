@@ -1,17 +1,13 @@
 # Ngoại lệ tên cũ (NAMING_CONVENTION mục 21.2). Mẫu GNU grep BRE khớp "<tệp>:<số dòng>:".
 # Lịch sử bàn giao giữ nguyên văn.
 ^logs/handover/
-# Thông báo bản quyền và nhãn hiệu: chỉ chủ sở hữu đổi (AGENTS.md B.1b, check "Bảo vệ bản quyền").
+# Thông báo bản quyền và nhãn hiệu: giữ nguyên văn (mục 21.2), chỉ chủ sở hữu đổi (AGENTS.md B.1b).
 ^NOTICE:
-# Cổng bản quyền, workflow và AGENTS.md: tệp được bảo vệ hoặc có dòng nhãn hiệu, đổi ở PR chủ sở hữu duyệt (docs/PLAN.md Phase TM, bước 2).
-^AGENTS.md:
+^README.md:[0-9]*:.*tên cũ tsudev
+# Cổng bản quyền: thay nguyên bản chuẩn ở Phase DUY (phiếu DUY1R), không sửa lẻ.
 ^scripts/bao-ve-ban-quyen
-^\.github/workflows/
-^README.md:[0-9]*:.*\(TRADEMARKS\|nhãn hiệu\)
-# Cask tên cũ: gỡ cùng PR dừng CI macOS (job doi-ten của ci.yml còn dùng nó).
-^Casks/tsudev-lotus.rb:
-^catalog.json:.*tsudev-lotus
-# Cổng kiểm của bộ quy ước (đồng bộ, không sửa tay).
-^scripts/check-standards.sh:
+^\.github/workflows/bao-ve-ban-quyen
 # catalog.json sinh từ Casks/sound-db.rb: sound.tsumind.com chưa chạy (04/12/2026), JSON không gắn được TMNC-EXCEPTION.
 ^catalog.json:[0-9]*:.*sound\.tsudev\.com
+# Cổng kiểm của bộ quy ước (đồng bộ, không sửa tay).
+^scripts/check-standards.sh:

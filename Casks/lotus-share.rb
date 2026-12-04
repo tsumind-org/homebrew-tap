@@ -13,7 +13,6 @@ cask "lotus-share" do
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
-  conflicts_with cask: "tsudev-lotus" # TMNC-EXCEPTION: cask cu, go o PR dung CI macOS
   depends_on macos: :monterey
 
   app "Lotus Share.app"

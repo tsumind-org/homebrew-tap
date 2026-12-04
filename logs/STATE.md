@@ -4,7 +4,7 @@
 
 ## Chờ chủ dự án
 
-- [OWNER] Duyệt PR bước 2 Phase TM (workflow, NOTICE, nhãn hiệu) bằng `nguyentrangtinhsu`.
+- [OWNER] Duyệt PR #18 (Phase TM bước 2: workflow, NOTICE, nhãn hiệu) bằng `nguyentrangtinhsu`.
 
 ## Hàng đợi task (làm từ trên xuống)
 
@@ -26,7 +26,7 @@
 ## Quyết định quan trọng
 
 - 04/12/2026 - Tên cask theo slug sản phẩm, khớp bucket Scoop (thống nhất với phiên `scoop-bucket`): `tsufiles`, `sound-db`,
-  `lotus-share`; đổi thẳng, không giữ cask cầu nối (`NAMING_CONVENTION.md` 21.1). `tsudev-lotus` xoá ở bước 2 vì job `doi-ten` còn dùng.
+  `lotus-share`; đổi thẳng, không giữ cask cầu nối (`NAMING_CONVENTION.md` 21.1). `tsudev-lotus` xoá ở bước 2 vì job `doi-ten` còn dùng. <!-- TMNC-EXCEPTION: lịch sử -->
 - 04/12/2026 - macOS tạm dừng (ADR-0009 bộ quy ước): tap không còn kiểm thử trên `macos-*`; bản đã phát hành giữ nguyên.
 
 ## Sự cố bảo mật

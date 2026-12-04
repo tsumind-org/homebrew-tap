@@ -11,7 +11,7 @@ import hashlib, json, os, re, sys, urllib.error, urllib.request
 # (cac tep cask, repo Release, ham ten tep macOS theo phien ban, tep SHA256SUMS cua Release)
 CASKS = [
     # Tu 26.11.1801: khuon VERSIONING v3 (nhan vYY.M.DDNN).
-    (("Casks/lotus-share.rb", "Casks/tsudev-lotus.rb"), "lotus-share",  # TMNC-EXCEPTION: cask cu, go o PR dung CI macOS
+    (("Casks/lotus-share.rb",), "lotus-share",
      lambda v: f"lotus-share_{v}_macos-universal.dmg", "SHA256SUMS.txt"),
     (("Casks/sound-db.rb",), "sound-db",
      lambda v: f"sound-db_{v}_universal-macos.zip", "SHA256SUMS"),
