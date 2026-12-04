@@ -10,7 +10,7 @@
 
 - [ ] Phase TM bước 2 (sau khi PR bước 1 gộp) - xem `docs/PLAN.md`.
 - [ ] Phase TM bước 3 khi `sound.tsumind.com`, `pkg.tsumind.com` trả `200`.
-- [ ] Phase HH, RQ, DUY.
+- [ ] Phase HH, DUY. Phase RQ: còn bước chạy `tools/test_cap_nhat.py` trong CI.
 - [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, TM7, TMD1.
 
 ## Đang thực hiện
@@ -20,6 +20,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Phase RQ: kiểm kê sạch (0 đỏ/Dependabot/secret/gitleaks/tsuguard); THREAT_MODEL; lọc phiên bản trong `cap-nhat.py`
+  chống chèn mã vào cask; PR Dependabot #15 thay bằng #19.
 - 04/12/2026 - Phase TM bước 1: sync `13.28.0`, cask `tsufiles`/`sound-db`, homepage `*.tsumind.com`, đóng băng TsuFiles (MAC0),
   `cap-nhat.py` bỏ qua Release không có tệp macOS, cổng tên `NAMING_LEGACY=full NAMING_STRICT=1` đạt.
 

@@ -41,7 +41,12 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 
 ## Phase RQ - Rà quét sâu bảo mật (phiếu RQ1)
 
-- [ ] `.standards/scripts/gh-ra-quet.sh --sau`, gitleaks toàn lịch sử, Scorecard; sửa nguyên nhân thật; ghi số trước/sau vào phiếu.
+- [x] `gh-ra-quet.sh --sau`: 0 workflow đỏ, 0 Dependabot, 0 secret, gitleaks 0, tsuguard 0 (04/12/2026).
+- [x] PR Dependabot #15 (MAJOR, chạm workflow) đóng, thay bằng PR #19 (SHA đối chiếu tag thật; chờ chủ sở hữu duyệt).
+- [x] `docs/THREAT_MODEL.md`; dismiss có lý do `Maintained`, `Fuzzing`. Giữ mở `Code-Review`, `Branch-Protection` (ADR-0011),
+      `CII-Best-Practices` (Phase HH), `SAST` (tự tăng).
+- [x] Gia cố `tools/cap-nhat.py`: lọc phiên bản/mã băm trước khi chèn vào cask (chống chèn mã Ruby qua tag Release) + `tools/test_cap_nhat.py`.
+- [ ] Chạy `tools/test_cap_nhat.py` trong CI (workflow, PR chủ sở hữu duyệt - gộp vào lần sửa workflow kế tiếp).
 
 ## Phase DUY - Nâng cổng bản quyền lên bản chuẩn (phiếu DUY1R)
 
