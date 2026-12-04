@@ -31,6 +31,11 @@
   `lotus-share`; đổi thẳng, không giữ cask cầu nối (`NAMING_CONVENTION.md` 21.1). `tsudev-lotus` xoá ở bước 2 vì job `doi-ten` còn dùng.
 - 04/12/2026 - macOS tạm dừng (ADR-0009 bộ quy ước): tap không còn kiểm thử trên `macos-*`; bản đã phát hành giữ nguyên.
 
+## Phase HH (04/12/2026)
+
+- 04/12/2026 - Phase HH: kế hoạch huy hiệu, hồ sơ OpenSSF 17470 (điền thử 100%, chưa nộp), `CONTRIBUTING.md`, `CHANGELOG.md`, `ruff` sạch.
+- [OWNER] Ủy quyền nộp hồ sơ OpenSSF Best Practices 17470 của repo này (Phase HH; đã điền thử 100%).
+
 ## Sự cố bảo mật
 
 - (chưa có)

@@ -2,6 +2,11 @@
 
 Cài các app [TsuMIND](https://tsumind.com) trên macOS bằng [Homebrew](https://brew.sh).
 
+_English: the official Homebrew tap for TsuMIND apps on macOS. Install with `brew install --cask tsumind-org/tap/<cask>`; every cask pins
+the SHA-256 of the released file. macOS builds are paused, so existing casks stay installable but may not get new versions.
+[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) ·
+[Report a vulnerability](https://github.com/tsumind-org/homebrew-tap/security/advisories/new)._
+
 > **Tạm dừng phát triển bản macOS** (ADR-0009 của bộ quy ước, 02/12/2026): hệ đang làm Windows rồi Android trước.
 > Các cask dưới đây giữ bản đã phát hành và vẫn cài được, nhưng có thể không nhận bản mới cho tới khi macOS mở lại.
 

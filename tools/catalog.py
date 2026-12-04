@@ -22,7 +22,7 @@ MACOS = {"monterey": "12", "ventura": "13", "sonoma": "14", "sequoia": "15", "ta
 
 
 def chuoi(s: str, khoa: str) -> str | None:
-    m = re.search(rf'^\s*{khoa} "([^"]*)"', s, re.M)
+    m = re.search(rf'^\s*{khoa} "([^"]*)"', s, re.MULTILINE)
     return m.group(1) if m else None
 
 
@@ -30,7 +30,7 @@ def build() -> dict:
     pkgs = []
     for f in sorted((GOC / "Casks").glob("*.rb")):
         s = f.read_text(encoding="utf-8")
-        n = re.search(r'^cask "([a-z0-9-]+)" do', s, re.M)
+        n = re.search(r'^cask "([a-z0-9-]+)" do', s, re.MULTILINE)
         if not n or n.group(1) != f.stem:
             sys.exit(f"{f.name}: ten cask khong khop ten tep")
         n = n.group(1)
@@ -43,9 +43,9 @@ def build() -> dict:
             "description": chuoi(s, "desc"),
             "homepage": chuoi(s, "homepage"),
             # `arch arm: ..., intel: ...` = hai ban rieng; khong co = mot tep cho moi may Mac.
-            "arch": ["arm64", "x64"] if re.search(r"^\s*arch arm:", s, re.M) else ["any"],
+            "arch": ["arm64", "x64"] if re.search(r"^\s*arch arm:", s, re.MULTILINE) else ["any"],
             "minMacos": MACOS.get(macos.group(1)) if macos else None,
-            "commands": re.findall(r'^\s*binary .*target: "([^"]+)"', s, re.M),
+            "commands": re.findall(r'^\s*binary .*target: "([^"]+)"', s, re.MULTILINE),
             "replacedBy": moi.group(1) if moi else None,
             "install": f"brew install --cask {TAP}/{n}",
             "installFull": f"brew install --cask {TAP}/{n}",

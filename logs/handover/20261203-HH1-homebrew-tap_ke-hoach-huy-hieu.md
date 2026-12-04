@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261203-HH1-homebrew-tap (`HD` + yêu cầu chủ dự án; Phase HH1 ở bộ quy ước)
 - **Từ**: `tsumind-org/tsumind-standards` (phiên `tsudev-standards`) - **Đến**: `tsumind-org/homebrew-tap` (`~/projects/homebrew-tap`)
 - **Thời điểm**: 03/12/2026
-- **Trạng thái**: MỞ
+- **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Ưu tiên / hạn**: trung bình - lập kế hoạch trong 7 ngày (10/12/2026); hồ sơ theo hạn trong kế hoạch
 - **Chuẩn**: bộ quy ước `13.2.0` - ADR-0012, `docs/CERTIFICATION.md` (PR tsumind-standards #204; trước khi gộp đọc trên nhánh `hh1-chuong-trinh-huy-hieu`)
 
@@ -14,12 +14,12 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
 
 ## 2. Việc cần làm (chỉ repo này)
 
-- [ ] 1. Thêm `## Kế hoạch huy hiệu` vào `docs/PLAN.md` theo `CERTIFICATION.md` mục 3: chọn các mã C1-C11 áp cho loại sản phẩm (mục 2),
+- [x] 1. Thêm `## Kế hoạch huy hiệu` vào `docs/PLAN.md` theo `CERTIFICATION.md` mục 3: chọn các mã C1-C11 áp cho loại sản phẩm (mục 2),
       mỗi dòng có trạng thái, đường dẫn hồ sơ, hạn, người làm. Nền tảng đang DỪNG (Linux/macOS/iOS, ADR-0009) ⇒ không lập hồ sơ mới.
-- [ ] 2. Repo chưa có hồ sơ OpenSSF Best Practices: nếu repo **Public** ⇒ soạn `docs/certification/openssf-best-practices.{json,md}` (mẫu: bộ quy ước `docs/certification/`), làm cho đạt mọi tiêu chí MUST trước, chạy thử `bp-wsl.cjs new` + `fill` (chưa `--submit`), ghi id vào kế hoạch; NỘP chỉ khi chủ dự án ủy quyền cho đúng repo này (ADR-0012 mục 2.5). Repo **Private** ⇒ C1 `không áp dụng: Private`.
-- [ ] 3. Hồ sơ cửa hàng/nền tảng đang có (Microsoft Store, Google Play, winget...): chuyển câu trả lời vào `docs/certification/<kenh>.md`
+- [x] 2. Repo chưa có hồ sơ OpenSSF Best Practices: nếu repo **Public** ⇒ soạn `docs/certification/openssf-best-practices.{json,md}` (mẫu: bộ quy ước `docs/certification/`), làm cho đạt mọi tiêu chí MUST trước, chạy thử `bp-wsl.cjs new` + `fill` (chưa `--submit`), ghi id vào kế hoạch; NỘP chỉ khi chủ dự án ủy quyền cho đúng repo này (ADR-0012 mục 2.5). Repo **Private** ⇒ C1 `không áp dụng: Private`.
+- [x] 3. Hồ sơ cửa hàng/nền tảng đang có (Microsoft Store, Google Play, winget...): chuyển câu trả lời vào `docs/certification/<kenh>.md`
       (hoặc trỏ tới `docs/store/<kenh>.md` đang có) để lần sau tái dùng.
-- [ ] 4. Sync bộ quy ước `13.2.0` khi đã phát hành.
+- [x] 4. Sync bộ quy ước `13.2.0` khi đã phát hành.
 
 
 ## 3. Rào chắn (ADR-0012 mục 2.3-2.5, `CERTIFICATION.md` mục 4)
@@ -41,4 +41,7 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
 
 ## 7. Kết quả (phiên nhận điền)
 
-- 
+- **Đã làm**: `## Kế hoạch huy hiệu` trong `docs/PLAN.md`; hồ sơ `docs/certification/openssf-best-practices.{json,md}`; tạo hồ sơ 17470 và điền
+  thử đạt 100%, **chưa nộp**. Mục 3: repo không có hồ sơ cửa hàng. Mục 4: đang ở `13.28.0`.
+- **Ngày**: 04/12/2026
+- **Ghi chú cho phiên gửi**: thêm 17470 vào sổ `CERTIFICATION.md` mục 6 sau khi nộp.
