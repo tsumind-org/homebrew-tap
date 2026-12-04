@@ -20,6 +20,7 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - PR #17, làn B, đã rà: toàn diff, không chạm workflow/permissions/bí mật; `.standards` khớp byte 13.28.0; gộp khi mọi check xanh.
 - 04/12/2026 - Phase TM bước 1: sync `13.28.0`, cask `tsufiles`/`sound-db`, homepage `*.tsumind.com`, đóng băng TsuFiles (MAC0),
   `cap-nhat.py` bỏ qua Release không có tệp macOS, cổng tên `NAMING_LEGACY=full NAMING_STRICT=1` đạt.
 
