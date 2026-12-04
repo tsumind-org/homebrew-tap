@@ -1,6 +1,6 @@
 # PHIẾU YÊU CẦU SEC2 - Trang `/security` với bằng chứng tin cậy TỰ KIỂM CHỨNG ĐƯỢC
 
-- **Mã phiếu**: 20261125-SEC2 (bản sao cho repo) - **Từ**: phiên `tsudev-8d`, 25/11/2026, theo yêu cầu chủ dự án - **Trạng thái**: MỞ
+- **Mã phiếu**: 20261125-SEC2 (bản sao cho repo) - **Từ**: phiên `tsudev-8d`, 25/11/2026, theo yêu cầu chủ dự án - **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap)
 - **Phiếu gốc (ĐỌC mục 0-2 TRƯỚC)**: `~/projects/logs/handover/20261125-SEC2_trang-security-bang-chung-tin-cay-toan-he.md`
 - **Website của repo**: -
 
@@ -20,3 +20,5 @@ E10 SECURITY.md (THIẾU) + Private vulnerability reporting · E1 chỉ khi đ�
 ## Kết quả xử lý
 
 - 25/11/2026 - tsudev-8d: mở phiếu.
+- 04/12/2026 - homebrew-tap: `SECURITY.md` dùng bản chung của org (`tsumind-org/.github`), báo lỗ hổng riêng tư đang bật, OpenSSF
+  Best Practices 17470 đạt passing. Hub `tsumind.com/security` chưa liệt kê repo này: gửi phiếu LO-0011 cho repo website.

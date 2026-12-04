@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261117-V1 (phiếu toàn hệ; bản sao đặt ở `logs/handover/` của từng repo)
 - **Từ**: phiên tsudev-27 (repo tsudev), 17/11/2026, theo yêu cầu trực tiếp của chủ dự án
 - **Đến**: phiên kế tiếp của MỌI repo trên máy (thứ tự ở mục 4)
-- **Trạng thái**: MỞ - mỗi repo ghi "Đã đọc" + PR + thẻ đầu tiên theo khuôn mới vào mục 6 của BẢN SAO trong repo mình
+- **Trạng thái**: ĐÓNG - 04/12/2026 (homebrew-tap) - mỗi repo ghi "Đã đọc" + PR + thẻ đầu tiên theo khuôn mới vào mục 6 của BẢN SAO trong repo mình
 
 ## 1. Vấn đề (đo 17/11/2026)
 
@@ -82,4 +82,5 @@ Tám kiểu đặt thẻ cùng tồn tại, khó so sánh/đối chiếu phiên 
 
 ## 6. Kết quả xử lý (mỗi repo điền vào bản sao của mình)
 
--
+- 04/12/2026 - homebrew-tap: đã đọc. Tap không có phiên bản hay Release riêng. `lotus-share` (26.11.1901) và `sound-db`
+  (26.12.0101) theo khuôn `vYY.M.DDNN`, `tools/cap-nhat.py` nhận đúng khuôn này; `tsufiles` đóng băng ở 2.4.1-vn.1 (phiếu MAC0).

@@ -10,7 +10,6 @@
 
 - [ ] Phase DUY - PR #25 đã mở (04/12/2026), chờ chủ sở hữu duyệt; gộp xong thì đánh `[x]` PLAN và đóng phiếu DUY1R.
 - [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS; theo KN-0018 của bộ quy ước).
-- [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R.
 
 ## Đang thực hiện
 
@@ -19,6 +18,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Đóng phiếu cũ V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R; sửa câu lỗi thời về `cap-nhat` trong README.
+- 04/12/2026 - Website còn hiện lệnh cài với tên cask cũ: gửi phiếu LO-0011 cho `tsumind-org/tsumind`.
 - 04/12/2026 - PR #18 và #19, làn B, đã rà: toàn diff, không nới `permissions`/`secrets`/trigger, không thêm action mới; bản gộp thử đạt mọi
   cổng. Chủ sở hữu duyệt đúng commit đầu PR. Phase TM bước 2 xong; đóng HD-0007, TM7, TMD1.
 - 04/12/2026 - PR #20, làn A, đã rà: toàn diff (cap-nhat.py lọc phiên bản, test, THREAT_MODEL); gộp khi mọi check xanh. Dismiss
