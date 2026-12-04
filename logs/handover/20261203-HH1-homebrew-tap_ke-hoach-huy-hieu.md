@@ -44,4 +44,5 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
 - **Đã làm**: `## Kế hoạch huy hiệu` trong `docs/PLAN.md`; hồ sơ `docs/certification/openssf-best-practices.{json,md}`; tạo hồ sơ 17470 và điền
   thử đạt 100%, **chưa nộp**. Mục 3: repo không có hồ sơ cửa hàng. Mục 4: đang ở `13.28.0`.
 - **Ngày**: 04/12/2026
-- **Ghi chú cho phiên gửi**: thêm 17470 vào sổ `CERTIFICATION.md` mục 6 sau khi nộp.
+- **Cập nhật 04/12/2026**: đã nộp, đạt passing 100%.
+- **Ghi chú cho phiên gửi**: thêm `homebrew-tap` (17470, passing) vào sổ `CERTIFICATION.md` mục 6.

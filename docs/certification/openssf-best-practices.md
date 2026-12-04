@@ -5,7 +5,7 @@ Nguồn sự thật là [`openssf-best-practices.json`](openssf-best-practices.j
 
 - Hồ sơ: [17470](https://www.bestpractices.dev/projects/17470)
 - Đối chiếu: 04/12/2026, bộ quy ước 13.28.0
-- **Trạng thái**: điền thử đạt 100%, **chưa nộp** (chờ chủ dự án ủy quyền cho repo này, ADR-0012 mục 2.5)
+- **Kết quả**: nộp 04/12/2026, đạt **passing** 100% (silver 13%)
 
 | Tiêu chí | Trạng thái | Bằng chứng |
 | --- | --- | --- |
