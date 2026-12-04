@@ -15,6 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - run: python3 tools/catalog.py --check
+      - name: test tools/cap-nhat.py (loc phien ban/ma bam)
+        run: python3 -I tools/test_cap_nhat.py
 
   kiem-cask:
     name: Kiem cu phap cask

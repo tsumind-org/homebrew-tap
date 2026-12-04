@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261203-RQ1-homebrew-tap (`HD` + yêu cầu chủ dự án; phiếu mẹ `20261203-RQ1` ở bộ quy ước)
 - **Từ**: `tsumind-org/tsumind-standards` (phiên điều phối `tsudev-standards-87`) - **Đến**: `tsumind-org/homebrew-tap` (`~/projects/homebrew-tap`)
 - **Thời điểm**: 10:44 03/12/2026
-- **Trạng thái**: MỞ
+- **Trạng thái**: XONG phần repo (còn PR #19 chờ chủ sở hữu, ruleset do điều phối áp)
 - **Ưu tiên / hạn**: cao - chủ dự án yêu cầu trực tiếp 03/12/2026; báo về trong 48 giờ (ADR-0011 mục 2.5)
 - **AKB**: `tsudisk#LES-20261203-0154`
 
@@ -59,8 +59,12 @@ Script: `.standards/scripts/gh-ra-quet.sh` sau khi sync `v13.0.0`; trước đó
 ## 7. Kết quả (phiên nhận điền)
 
 - **Trước / sau** (code scanning · Dependabot · secret · PR Dependabot · workflow đỏ · audit · gitleaks · tsuguard):
-- **PR**:
-- **Dismiss có lý do** (số cảnh báo + mục `THREAT_MODEL.md`):
-- **Điều kiện ADR-0011 2.4** (`nguoi-duyet` có `write`? PR mở bị ảnh hưởng?):
-- **Ngày**:
-- **Ghi chú cho phiên gửi**:
+  6 · 0 · 0 · 1 · 0 · - · 0 · 0  →  4 · 0 · 0 · 0 · 0 · - · 0 · 0 (không có lockfile/phụ thuộc gói để audit).
+- **PR**: PR rà quét (THREAT_MODEL, lọc phiên bản trong `tools/cap-nhat.py`); #19 thay Dependabot #15 (MAJOR, chờ chủ sở hữu vì chạm workflow).
+- **Dismiss có lý do**: 2 (`Maintained`, `Fuzzing`) - `docs/THREAT_MODEL.md` mục 3. Giữ mở: `Code-Review`, `Branch-Protection` (ADR-0011),
+  `CII-Best-Practices` (Phase HH), `SAST` (tự tăng khi commit cũ ra khỏi cửa sổ).
+- **Điều kiện ADR-0011 2.4**: `nguyentrangtinhsu` có quyền `admin` trên repo (≥ `write`). PR mở bị ảnh hưởng khi bắt 1 người duyệt: #18, #19
+  (đều đang chờ chủ sở hữu duyệt nên không thêm việc). `bypass_actors` = 2 (deploy key của `cap-nhat` + 1 mục cần điều phối đối chiếu).
+- **Ngày**: 04/12/2026
+- **Ghi chú cho phiên gửi**: phát hiện `cap-nhat.py` chèn `tag_name` Release thẳng vào tệp Ruby của cask; đã thêm bộ lọc. Repo khác sinh
+  manifest từ dữ liệu Release (scoop-bucket, winget, linux-packages) nên kiểm cùng lỗi - xem phiếu KN gửi bộ quy ước.
