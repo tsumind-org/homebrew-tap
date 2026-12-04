@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sinh catalog.json (danh muc may doc, schema 1) tu Casks/*.rb - nguon cho website *.tsumind.com va install.sh
 cua tsumind.com (tsumind-standards PACKAGING.md muc 6, 8), cung dang voi catalog.json cua kho goi Linux
-(https://pkg.tsudev.com/catalog.json - TMNC-EXCEPTION: pkg.tsumind.com chua chay 04/12/2026).
+(https://pkg.tsumind.com/catalog.json).
 
 Tat dinh, chi gom cask dang co trong tap (moi cask tren main da qua CI cai thu that tren macOS).
 Cask `deprecate! ... replacement_cask: "<moi>"` ghi `replacedBy`.

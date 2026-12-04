@@ -30,7 +30,10 @@ Bước 2 - PR cần chủ sở hữu duyệt (chạm `.github/workflows/`, `NOT
 - [x] Thu hẹp `allowlist-legacy.txt` còn `^logs/handover/` + phần mục 21.2.
 - [x] Metadata repo GitHub (mô tả, homepage) sang TsuMIND - đã đúng từ trước (kiểm 04/12/2026).
 
-Bước 3 - khi host mới chạy (`200`): homepage `sound-db` → `https://sound.tsumind.com/`; README/docstring `pkg.tsumind.com`; bỏ dòng allowlist.
+Bước 3 - khi host mới chạy (`200`):
+
+- [x] `pkg.tsumind.com`: đổi docstring `tools/catalog.py` (04/12/2026).
+- [ ] `sound.tsumind.com` (chưa chạy 04/12/2026): homepage `sound-db` → `https://sound.tsumind.com/`; chạy lại `tools/catalog.py`; bỏ dòng allowlist.
 
 Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh` không còn mục 5g; README, catalog không còn tên cũ ngoài 21.2.
 
