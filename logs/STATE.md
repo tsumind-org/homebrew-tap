@@ -4,12 +4,12 @@
 
 ## Chờ chủ dự án
 
-- (không có)
+- [ ] [OWNER] Duyệt PR #25 (nâng cổng bản quyền, phiếu DUY1R): đọc diff rồi Approve bằng tài khoản chủ sở hữu.
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase DUY - nâng cổng bản quyền (chuẩn bị PR; chủ sở hữu duyệt).
-- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200`.
+- [ ] Phase DUY - PR #25 đã mở (04/12/2026), chờ chủ sở hữu duyệt; gộp xong thì đánh `[x]` PLAN và đóng phiếu DUY1R.
+- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS; theo KN-0018 của bộ quy ước).
 - [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R.
 
 ## Đang thực hiện
