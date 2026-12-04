@@ -4,11 +4,10 @@
 
 ## Chờ chủ dự án
 
-- [ ] [OWNER] Duyệt PR #25 (nâng cổng bản quyền, phiếu DUY1R): đọc diff rồi Approve bằng tài khoản chủ sở hữu.
+- (không có)
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase DUY - PR #25 đã mở (04/12/2026), chờ chủ sở hữu duyệt; gộp xong thì đánh `[x]` PLAN và đóng phiếu DUY1R.
 - [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS; theo KN-0018 của bộ quy ước).
 
 ## Đang thực hiện
@@ -18,6 +17,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Phase DUY xong: PR #25, làn B, đã rà: toàn diff, cổng khớp bản chuẩn, không nới quyền workflow. Chủ sở hữu duyệt đúng
+  commit đầu PR; đóng phiếu DUY1R.
 - 04/12/2026 - Đóng phiếu cũ V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R; sửa câu lỗi thời về `cap-nhat` trong README.
 - 04/12/2026 - Website còn hiện lệnh cài với tên cask cũ: gửi phiếu LO-0011 cho `tsumind-org/tsumind`.
 - 04/12/2026 - PR #18 và #19, làn B, đã rà: toàn diff, không nới `permissions`/`secrets`/trigger, không thêm action mới; bản gộp thử đạt mọi
