@@ -8,7 +8,7 @@
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS; theo KN-0018 của bộ quy ước).
+- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS) - chờ XD-0002 (gửi `sound-db`).
 
 ## Đang thực hiện
 
@@ -17,6 +17,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Gửi XD-0002 cho `sound-db` (homebrew-tap chờ `sound.tsumind.com`, báo lại khi `200`) và KN-0022 cho bộ quy ước (việc
+  không tự làm được phải có phiếu gửi phiên làm được - chủ dự án yêu cầu).
 - 04/12/2026 - Phase DUY xong: PR #25, làn B, đã rà: toàn diff, cổng khớp bản chuẩn, không nới quyền workflow. Chủ sở hữu duyệt đúng
   commit đầu PR; đóng phiếu DUY1R.
 - 04/12/2026 - Đóng phiếu cũ V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, HD3, KN9R; sửa câu lỗi thời về `cap-nhat` trong README.
