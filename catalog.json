@@ -12,7 +12,7 @@
    "version": "26.11.1901",
    "displayName": "Lotus Share",
    "description": "Gui tep giua cac thiet bi trong cung mang, khong can Internet",
-   "homepage": "https://lotus.tsudev.com/",
+   "homepage": "https://lotus.tsumind.com/",
    "arch": [
     "any"
    ],
@@ -23,41 +23,7 @@
    "installFull": "brew install --cask tsumind-org/tap/lotus-share"
   },
   {
-   "name": "tsudev-files",
-   "version": "2.4.1-vn.1",
-   "displayName": "TsuFiles",
-   "description": "Chuyen doi tep ngoai tuyen 260+ dinh dang - ban Viet hoa cua Filee",
-   "homepage": "https://files.tsudev.com/",
-   "arch": [
-    "arm64",
-    "x64"
-   ],
-   "minMacos": null,
-   "commands": [
-    "tsufiles",
-    "tsudev-files"
-   ],
-   "replacedBy": null,
-   "install": "brew install --cask tsumind-org/tap/tsudev-files",
-   "installFull": "brew install --cask tsumind-org/tap/tsudev-files"
-  },
-  {
-   "name": "tsudev-lotus",
-   "version": "26.11.1901",
-   "displayName": "Lotus Share",
-   "description": "Gui tep giua cac thiet bi trong cung mang, khong can Internet",
-   "homepage": "https://lotus.tsudev.com/",
-   "arch": [
-    "any"
-   ],
-   "minMacos": "12",
-   "commands": [],
-   "replacedBy": "lotus-share",
-   "install": "brew install --cask tsumind-org/tap/tsudev-lotus",
-   "installFull": "brew install --cask tsumind-org/tap/tsudev-lotus"
-  },
-  {
-   "name": "tsudev-sound-db",
+   "name": "sound-db",
    "version": "26.12.0101",
    "displayName": "Sound Db",
    "description": "May do am thanh chinh xac: dB, pho FFT, dai octave, cao do",
@@ -68,8 +34,41 @@
    "minMacos": "12",
    "commands": [],
    "replacedBy": null,
-   "install": "brew install --cask tsumind-org/tap/tsudev-sound-db",
-   "installFull": "brew install --cask tsumind-org/tap/tsudev-sound-db"
+   "install": "brew install --cask tsumind-org/tap/sound-db",
+   "installFull": "brew install --cask tsumind-org/tap/sound-db"
+  },
+  {
+   "name": "tsudev-lotus",
+   "version": "26.11.1901",
+   "displayName": "Lotus Share",
+   "description": "Gui tep giua cac thiet bi trong cung mang, khong can Internet",
+   "homepage": "https://lotus.tsumind.com/",
+   "arch": [
+    "any"
+   ],
+   "minMacos": "12",
+   "commands": [],
+   "replacedBy": "lotus-share",
+   "install": "brew install --cask tsumind-org/tap/tsudev-lotus",
+   "installFull": "brew install --cask tsumind-org/tap/tsudev-lotus"
+  },
+  {
+   "name": "tsufiles",
+   "version": "2.4.1-vn.1",
+   "displayName": "TsuFiles",
+   "description": "Chuyen doi tep ngoai tuyen 260+ dinh dang - ban Viet hoa cua Filee",
+   "homepage": "https://files.tsumind.com/",
+   "arch": [
+    "arm64",
+    "x64"
+   ],
+   "minMacos": null,
+   "commands": [
+    "tsufiles"
+   ],
+   "replacedBy": null,
+   "install": "brew install --cask tsumind-org/tap/tsufiles",
+   "installFull": "brew install --cask tsumind-org/tap/tsufiles"
   }
  ]
 }

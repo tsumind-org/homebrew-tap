@@ -5,7 +5,7 @@ cask "tsudev-lotus" do
   url "https://github.com/tsumind-org/lotus-share/releases/download/v#{version}/lotus-share_#{version}_macos-universal.dmg"
   name "Lotus Share"
   desc "Gui tep giua cac thiet bi trong cung mang, khong can Internet"
-  homepage "https://lotus.tsudev.com/"
+  homepage "https://lotus.tsumind.com/"
 
   livecheck do
     url :url
