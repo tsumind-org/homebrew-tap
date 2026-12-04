@@ -13,7 +13,7 @@ jobs:
     name: catalog.json khop Casks/
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: python3 tools/catalog.py --check
       - name: test tools/cap-nhat.py (loc phien ban/ma bam)
         run: python3 -I tools/test_cap_nhat.py
@@ -22,7 +22,7 @@ jobs:
     name: Kiem cu phap cask
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: ruby -c tung cask
         run: |
           set -euo pipefail
@@ -32,7 +32,7 @@ jobs:
     name: Cong ten TsuMIND va quy uoc
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: check-naming (NAMING_CONVENTION muc 21)
         run: NAMING_LEGACY=full NAMING_STRICT=1 bash .standards/scripts/check-naming.sh
       - name: check-standards
