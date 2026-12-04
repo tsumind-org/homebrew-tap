@@ -38,21 +38,6 @@
    "installFull": "brew install --cask tsumind-org/tap/sound-db"
   },
   {
-   "name": "tsudev-lotus",
-   "version": "26.11.1901",
-   "displayName": "Lotus Share",
-   "description": "Gui tep giua cac thiet bi trong cung mang, khong can Internet",
-   "homepage": "https://lotus.tsumind.com/",
-   "arch": [
-    "any"
-   ],
-   "minMacos": "12",
-   "commands": [],
-   "replacedBy": "lotus-share",
-   "install": "brew install --cask tsumind-org/tap/tsudev-lotus",
-   "installFull": "brew install --cask tsumind-org/tap/tsudev-lotus"
-  },
-  {
    "name": "tsufiles",
    "version": "2.4.1-vn.1",
    "displayName": "TsuFiles",

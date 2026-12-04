@@ -10,7 +10,7 @@ thử trên runner `macos-*`. Mở lại macOS ⇒ hỏi chủ dự án ngày, t
 Bước 1 - PR của máy (agent tự gộp khi xanh):
 
 - [x] Đồng bộ bộ quy ước `13.28.0` (`.standards/`, `scripts/check-standards.sh`).
-- [x] Đổi tên cask theo slug sản phẩm, khớp bucket Scoop: `tsudev-files` → `tsufiles`, `tsudev-sound-db` → `sound-db`
+- [x] Đổi tên cask theo slug sản phẩm, khớp bucket Scoop: `tsudev-files` → `tsufiles`, `tsudev-sound-db` → `sound-db` <!-- TMNC-EXCEPTION: lịch sử đổi tên -->
       (đổi thẳng theo `NAMING_CONVENTION.md` mục 21.1, chưa có người dùng thật).
 - [x] Homepage sang `*.tsumind.com` khi host trả `200`: `lotus`, `files`. `sound.tsumind.com`, `pkg.tsumind.com` chưa chạy ⇒ giữ tên cũ
       kèm `TMNC-EXCEPTION`.
@@ -21,13 +21,14 @@ Bước 1 - PR của máy (agent tự gộp khi xanh):
 
 Bước 2 - PR cần chủ sở hữu duyệt (chạm `.github/workflows/`, `NOTICE`, dòng nhãn hiệu; check `Bảo vệ bản quyền`):
 
-- [ ] ADR-0009: gỡ job `cai-thu`, `doi-ten` (runner macOS) khỏi `ci.yml`; thay bằng kiểm trên Ubuntu (catalog, cú pháp Ruby, cổng
+- [x] ADR-0009: gỡ job `cai-thu`, `doi-ten` (runner macOS) khỏi `ci.yml`; thay bằng kiểm trên Ubuntu (catalog, cú pháp Ruby, cổng
       tên `NAMING_LEGACY=full NAMING_STRICT=1`, `check-standards.sh`).
-- [ ] `cap-nhat.yml`: chạy Ubuntu, không cài thử macOS, bỏ lịch 6 giờ (chỉ `workflow_dispatch`); đổi `tsudev-bot`, tên tap thử.
-- [ ] Xoá cask `tsudev-lotus` (+ `conflicts_with` ở `lotus-share`, mục trong `tools/cap-nhat.py`, dòng allowlist).
-- [ ] `NOTICE`, `AGENTS.md`, README mục giấy phép, chú thích `scripts/bao-ve-ban-quyen.mjs`: TsuDEV → TsuMIND, liên kết `tsumind-org`.
-- [ ] Thu hẹp `allowlist-legacy.txt` còn `^logs/handover/` + phần mục 21.2.
-- [ ] Metadata repo GitHub (mô tả, homepage) sang TsuMIND.
+- [x] `cap-nhat.yml`: chạy Ubuntu, không cài thử macOS, bỏ lịch 6 giờ (chỉ `workflow_dispatch`); đổi tên bot sang `tsumind-bot`.
+- [x] Xoá cask `tsudev-lotus` (+ `conflicts_with` ở `lotus-share`, mục trong `tools/cap-nhat.py`, dòng allowlist). <!-- TMNC-EXCEPTION: lịch sử -->
+- [x] `NOTICE` (thêm đoạn TsuMIND, giữ dòng cũ theo mục 21.2), `AGENTS.md`, README mục giấy phép: liên kết `tsumind-org`.
+      Chú thích cổng bản quyền đổi cùng Phase DUY (thay nguyên bản chuẩn).
+- [x] Thu hẹp `allowlist-legacy.txt` còn `^logs/handover/` + phần mục 21.2.
+- [x] Metadata repo GitHub (mô tả, homepage) sang TsuMIND - đã đúng từ trước (kiểm 04/12/2026).
 
 Bước 3 - khi host mới chạy (`200`): homepage `sound-db` → `https://sound.tsumind.com/`; README/docstring `pkg.tsumind.com`; bỏ dòng allowlist.
 
@@ -47,7 +48,7 @@ Nghiệm thu: lệnh kiểm tên đạt và bật trong CI; `check-standards.sh`
 - [x] `docs/THREAT_MODEL.md`; dismiss có lý do `Maintained`, `Fuzzing`. Giữ mở `Code-Review`, `Branch-Protection` (ADR-0011),
       `CII-Best-Practices` (Phase HH), `SAST` (tự tăng).
 - [x] Gia cố `tools/cap-nhat.py`: lọc phiên bản/mã băm trước khi chèn vào cask (chống chèn mã Ruby qua tag Release) + `tools/test_cap_nhat.py`.
-- [ ] Chạy `tools/test_cap_nhat.py` trong CI (workflow, PR chủ sở hữu duyệt - gộp vào lần sửa workflow kế tiếp).
+- [x] Chạy `tools/test_cap_nhat.py` trong CI (job `catalog` của `ci.yml`, PR #18).
 
 ## Phase DUY - Nâng cổng bản quyền lên bản chuẩn (phiếu DUY1R)
 

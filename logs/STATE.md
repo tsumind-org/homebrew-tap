@@ -4,13 +4,14 @@
 
 ## Chờ chủ dự án
 
-- [OWNER] Duyệt PR bước 2 Phase TM (workflow, NOTICE, nhãn hiệu) bằng `nguyentrangtinhsu`.
+- [OWNER] Duyệt bằng `nguyentrangtinhsu`, theo thứ tự: PR #18 (Phase TM bước 2: workflow, NOTICE, nhãn hiệu), rồi PR #19 (nâng action
+  MAJOR, xếp chồng trên #18).
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM bước 2 (sau khi PR bước 1 gộp) - xem `docs/PLAN.md`.
+- [ ] Phase TM bước 2: PR #18 đã sẵn sàng, chờ chủ sở hữu duyệt.
 - [ ] Phase TM bước 3 khi `sound.tsumind.com`, `pkg.tsumind.com` trả `200`.
-- [ ] Phase HH, DUY. Phase RQ: còn bước chạy `tools/test_cap_nhat.py` trong CI.
+- [ ] Phase HH, DUY.
 - [ ] Rà và điền "Kết quả" cho phiếu cũ còn MỞ: V1, AV1, SEC1, SEC2, SEC3, UI2, GH1, TM7, TMD1.
 
 ## Đang thực hiện
@@ -20,15 +21,18 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - PR #20, làn A, đã rà: toàn diff (cap-nhat.py lọc phiên bản, test, THREAT_MODEL); gộp khi mọi check xanh. Dismiss
+  Scorecard #7 Maintained, #5 Fuzzing theo THREAT_MODEL mục 3.
 - 04/12/2026 - Phase RQ: kiểm kê sạch (0 đỏ/Dependabot/secret/gitleaks/tsuguard); THREAT_MODEL; lọc phiên bản trong `cap-nhat.py`
   chống chèn mã vào cask; PR Dependabot #15 thay bằng #19.
+- 04/12/2026 - PR #17, làn B, đã rà: toàn diff, không chạm workflow/permissions/bí mật; `.standards` khớp byte 13.28.0; gộp khi mọi check xanh.
 - 04/12/2026 - Phase TM bước 1: sync `13.28.0`, cask `tsufiles`/`sound-db`, homepage `*.tsumind.com`, đóng băng TsuFiles (MAC0),
   `cap-nhat.py` bỏ qua Release không có tệp macOS, cổng tên `NAMING_LEGACY=full NAMING_STRICT=1` đạt.
 
 ## Quyết định quan trọng
 
 - 04/12/2026 - Tên cask theo slug sản phẩm, khớp bucket Scoop (thống nhất với phiên `scoop-bucket`): `tsufiles`, `sound-db`,
-  `lotus-share`; đổi thẳng, không giữ cask cầu nối (`NAMING_CONVENTION.md` 21.1). `tsudev-lotus` xoá ở bước 2 vì job `doi-ten` còn dùng.
+  `lotus-share`; đổi thẳng, không giữ cask cầu nối (`NAMING_CONVENTION.md` 21.1). `tsudev-lotus` xoá ở bước 2 vì job `doi-ten` còn dùng. <!-- TMNC-EXCEPTION: lịch sử -->
 - 04/12/2026 - macOS tạm dừng (ADR-0009 bộ quy ước): tap không còn kiểm thử trên `macos-*`; bản đã phát hành giữ nguyên.
 
 ## Phase HH (04/12/2026)
