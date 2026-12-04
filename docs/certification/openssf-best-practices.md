@@ -68,7 +68,7 @@ Nguồn sự thật là [`openssf-best-practices.json`](openssf-best-practices.j
 | `vulnerabilities_fixed_60_days` | Met | No known unpatched vulnerability: 0 open Dependabot alerts and 0 open CodeQL alerts (checked 4 December 2026). |
 | `vulnerabilities_critical_fixed` | Met | No critical vulnerability has been reported. |
 | `no_leaked_credentials` | Met | 0 open secret scanning alerts and 0 gitleaks findings (checked 4 December 2026). |
-| `static_analysis` | Met | CodeQL default setup (Python, Ruby, JavaScript, GitHub Actions): https://github.com/tsumind-org/homebrew-tap/security/code-scanning |
+| `static_analysis` | Met | CodeQL default setup (Python, Ruby, JavaScript, GitHub Actions): https://github.com/tsumind-org/homebrew-tap/actions/workflows/github-code-scanning/codeql |
 | `static_analysis_common_vulnerabilities` | Met | The CodeQL security queries look for common vulnerabilities such as injection and unsafe workflows. |
 | `static_analysis_fixed` | Met | 0 open CodeQL alerts. The open OpenSSF Scorecard findings are about repository process (review, branch protection), not exploitable code. |
 | `static_analysis_often` | Met | CodeQL runs on pull requests, on pushes to main and weekly. |

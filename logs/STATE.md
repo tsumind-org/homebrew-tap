@@ -34,7 +34,8 @@
 ## Phase HH (04/12/2026)
 
 - 04/12/2026 - Phase HH: kế hoạch huy hiệu, hồ sơ OpenSSF 17470 (điền thử 100%, chưa nộp), `CONTRIBUTING.md`, `CHANGELOG.md`, `ruff` sạch.
-- [OWNER] Ủy quyền nộp hồ sơ OpenSSF Best Practices 17470 của repo này (Phase HH; đã điền thử 100%).
+- [OWNER] Nộp hồ sơ OpenSSF 17470: chủ dự án đã ủy quyền 04/12/2026, lớp quyền Claude Code chặn agent nộp. Chạy trong phiên:
+  `! node ~/projects/logs/tools/bestpractices/bp-wsl.cjs fill 17470 docs/certification/openssf-best-practices.json --submit`
 
 ## Sự cố bảo mật
 
