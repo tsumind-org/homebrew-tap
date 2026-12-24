@@ -1,17 +1,13 @@
-homebrew-tap - Homebrew tap of the tsudev ecosystem
+homebrew-tap - Homebrew tap of the TsuMIND ecosystem
 Copyright 2026 TsuMIND - https://tsumind.com
 
-This repository (Homebrew casks, catalog and tools) is developed and owned by tsudev. It is licensed under the Apache License, Version 2.0 (see LICENSE).
+This repository (Homebrew casks, catalog and tools) is developed and owned by TsuMIND. It is licensed under the Apache License, Version 2.0 (see LICENSE).
 Under section 4(d) of that license, any redistribution or derivative work MUST keep this NOTICE
 file, and all copyright, patent, trademark and attribution notices, intact.
 
 The applications installed by these casks are distributed under their own licenses; see the
 repository of each product.
 
-The name "tsudev", the tsudev logo and the product names and logos of the tsudev ecosystem are
-trademarks of tsudev. The Apache License does NOT grant permission to use them (section 6).
+The names "TsuMIND" and "tsudev" (the name of the ecosystem before 30/11/2026), their logos and the product names and
+logos of the ecosystem are trademarks of TsuMIND. The Apache License does NOT grant permission to use them (section 6).
 See https://github.com/tsumind-org/tsumind/blob/main/TRADEMARKS.md
-
-From 30/11/2026 the ecosystem is named "TsuMIND" (https://tsumind.com); the name "TsuMIND" and the
-TsuMIND logo are trademarks of the same owner, on the same terms as the "tsudev" name and logo above,
-which remain protected.
