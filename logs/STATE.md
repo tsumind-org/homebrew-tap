@@ -8,7 +8,7 @@
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM bước 3: đổi homepage `sound-db` khi `sound.tsumind.com` trả `200` (04/12/2026: chưa có DNS) - chờ XD-0002 (gửi `sound-db`).
+Không có việc chờ.
 
 ## Đang thực hiện
 
@@ -17,6 +17,8 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 25/12/2026 - Phase TM bước 3 xong: `sound.tsumind.com` trả `200`, homepage cask `sound-db` đổi sang tên mới; cask đóng băng ở 26.12.0101 như `tsufiles`
+  (ADR-0009) để đối chiếu kênh gói hết báo "chậm".
 - 04/12/2026 - Gửi XD-0002 cho `sound-db` (homebrew-tap chờ `sound.tsumind.com`, báo lại khi `200`) và KN-0022 cho bộ quy ước (việc
   không tự làm được phải có phiếu gửi phiên làm được - chủ dự án yêu cầu).
 - 04/12/2026 - Phase DUY xong: PR #25, làn B, đã rà: toàn diff, cổng khớp bản chuẩn, không nới quyền workflow. Chủ sở hữu duyệt đúng
