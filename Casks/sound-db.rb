@@ -5,13 +5,11 @@ cask "sound-db" do
   url "https://github.com/tsumind-org/sound-db/releases/download/v#{version}/sound-db_#{version}_universal-macos.zip"
   name "Sound Db"
   desc "May do am thanh chinh xac: dB, pho FFT, dai octave, cao do"
-  # TMNC-EXCEPTION: sound.tsumind.com chua chay (04/12/2026); doi khi host moi tra 200 (logs/STATE.md).
-  homepage "https://sound.tsudev.com/" # TMNC-EXCEPTION
+  homepage "https://sound.tsumind.com/"
 
+  # macOS tam dung (bo quy uoc ADR-0009): dong bang o 26.12.0101, ban Release moi hon khong co tep macOS.
   livecheck do
-    url :url
-    strategy :github_latest
-    regex(/v?(\d+(?:\.\d+)+)/i)
+    skip "Ban macOS tam dung phat trien (ADR-0009)"
   end
 
   depends_on macos: :monterey
@@ -26,6 +24,7 @@ cask "sound-db" do
   ]
 
   caveats <<~EOS
+    Ban macOS cua Sound Db dang tam dung phat trien: cask giu o 26.12.0101, khong nhan ban moi.
     Ban macOS chua ky bang chung thu Apple Developer. Lan dau mo: chuot phai vao Sound Db > Mo.
     Kiem chung nguon goc: gh attestation verify <tep> -R tsumind-org/sound-db
   EOS
