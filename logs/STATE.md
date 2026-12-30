@@ -17,6 +17,7 @@ Không có việc chờ.
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 30/12/2026 - Cask `lotus-share` đóng băng ở 26.11.1901 (ADR-0009) như `tsufiles`, `sound-db`, để đối chiếu kênh gói hết báo lệch (LO-0102).
 - 25/12/2026 - Phase TM bước 3 xong: `sound.tsumind.com` trả `200`, homepage cask `sound-db` đổi sang tên mới; cask đóng băng ở 26.12.0101 như `tsufiles`
   (ADR-0009) để đối chiếu kênh gói hết báo "chậm".
 - 04/12/2026 - Gửi XD-0002 cho `sound-db` (homebrew-tap chờ `sound.tsumind.com`, báo lại khi `200`) và KN-0022 cho bộ quy ước (việc

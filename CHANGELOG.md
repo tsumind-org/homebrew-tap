@@ -5,6 +5,10 @@ Notes for each app version are in the GitHub Releases of that app.
 
 _Tiếng Việt: thay đổi ảnh hưởng người dùng tap, ghi theo ngày; ghi chú từng phiên bản app nằm ở Release của app đó._
 
+## 30/12/2026
+
+- `lotus-share` stays at 26.11.1901 while macOS builds are paused.
+
 ## 25/12/2026
 
 - `sound-db` stays at 26.12.0101 while macOS builds are paused. Its homepage is now `https://sound.tsumind.com/`.

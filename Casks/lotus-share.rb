@@ -7,10 +7,9 @@ cask "lotus-share" do
   desc "Gui tep giua cac thiet bi trong cung mang, khong can Internet"
   homepage "https://lotus.tsumind.com/"
 
+  # macOS tam dung (bo quy uoc ADR-0009): dong bang o 26.11.1901, ban Release moi hon khong co tep macOS.
   livecheck do
-    url :url
-    strategy :github_latest
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    skip "Ban macOS tam dung phat trien (ADR-0009)"
   end
 
   depends_on macos: :monterey
