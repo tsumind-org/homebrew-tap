@@ -17,6 +17,7 @@ Không có việc chờ.
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 30/12/2026 - Tắt workflow `cap-nhat.yml` trên GitHub, đóng LO-0024: cả ba cask đã đóng băng (ADR-0009), deploy key của bot không còn. Bật lại khi macOS làm lại.
 - 30/12/2026 - Cask `lotus-share` đóng băng ở 26.11.1901 (ADR-0009) như `tsufiles`, `sound-db`, để đối chiếu kênh gói hết báo lệch (LO-0102).
 - 25/12/2026 - Phase TM bước 3 xong: `sound.tsumind.com` trả `200`, homepage cask `sound-db` đổi sang tên mới; cask đóng băng ở 26.12.0101 như `tsufiles`
   (ADR-0009) để đối chiếu kênh gói hết báo "chậm".

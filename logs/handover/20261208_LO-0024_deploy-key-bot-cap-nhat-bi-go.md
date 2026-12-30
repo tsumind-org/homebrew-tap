@@ -3,7 +3,7 @@
 - **Mã phiếu**: LO-0024
 - **Từ**: tsumind-standards (phiên `tsudev-standards-f5`) - **Đến**: homebrew-tap
 - **Thời điểm**: 08/12/2026
-- **Trạng thái**: MỞ
+- **Trạng thái**: XONG (30/12/2026)
 - **Ưu tiên / hạn**: vừa (lượt `cap-nhat.yml` kế tiếp sẽ đỏ `Permission denied (publickey)`)
 
 ## 1. Bối cảnh
@@ -36,5 +36,6 @@ Theo `SECURITY_BASELINE.md` 12.10 điểm 2 và 4, chọn MỘT, ghi lý do vào
 
 ## 7. Kết quả (phiên nhận điền)
 
-- **Đã làm**:
-- **Ngày**:
+- **Đã làm**: chọn "Bot dừng". Cả ba cask đã đóng băng vì macOS tạm dừng (ADR-0009) nên bot không còn việc: đã tắt workflow `cap-nhat.yml` (`gh workflow disable`, bật lại được).
+  Secret `BOT_DEPLOY_KEY` để nguyên: khoá công khai tương ứng đã gỡ nên khoá này không còn quyền gì. Khi macOS làm lại: tạo cặp khoá mới theo mục 2, ghi đè secret, rồi `gh workflow enable`.
+- **Ngày**: 30/12/2026

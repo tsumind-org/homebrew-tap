@@ -38,7 +38,7 @@ CI từ chối nếu tệp cũ, `cap-nhat` sinh lại cùng commit cập nhật 
 
 - Mỗi cask ghim **SHA-256** lấy từ `SHA256SUMS` của chính Release trên `tsumind-org` và được đối chiếu với tệp tải
   về trước khi cập nhật; Homebrew từ chối cài nếu không khớp.
-- Workflow `cap-nhat` (chạy tay) lấy Release mới và đối chiếu mã băm trước khi đẩy lên; không cài thử trên macOS khi bản macOS tạm dừng.
+- Workflow `cap-nhat` (đang tắt vì bản macOS tạm dừng; khi bật thì chạy tay) lấy Release mới và đối chiếu mã băm trước khi đẩy lên; không cài thử trên macOS khi bản macOS tạm dừng.
 - App chưa được Apple công chứng (notarize): lần mở đầu macOS có thể cảnh báo. Kiểm nguồn gốc bằng
   `gh attestation verify` hoặc mã băm trong Release.
 - Quy ước đóng gói: [`tsumind-standards/docs/PACKAGING.md`](https://github.com/tsumind-org/tsumind-standards/blob/main/docs/PACKAGING.md).
