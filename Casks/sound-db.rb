@@ -3,7 +3,7 @@ cask "sound-db" do
   sha256 "4bd1f2b916bbefe51ac51cedc0fd10b98060ff1895e41d18227175ed5d8182e2"
 
   url "https://github.com/tsumind-org/sound-db/releases/download/v#{version}/sound-db_#{version}_universal-macos.zip"
-  name "Sound Db"
+  name "Sound dB"
   desc "May do am thanh chinh xac: dB, pho FFT, dai octave, cao do"
   homepage "https://sound.tsumind.com/"
 
@@ -14,6 +14,7 @@ cask "sound-db" do
 
   depends_on macos: :monterey
 
+  # Tên thư mục .app trong gói 26.12.0101 đã phát hành, không đổi theo cách viết mới.
   app "Sound Db.app"
 
   # TMNC-EXCEPTION: bundle id cua ban da phat hanh van la com.tsudev.sounddb.
@@ -24,8 +25,8 @@ cask "sound-db" do
   ]
 
   caveats <<~EOS
-    Ban macOS cua Sound Db dang tam dung phat trien: cask giu o 26.12.0101, khong nhan ban moi.
-    Ban macOS chua ky bang chung thu Apple Developer. Lan dau mo: chuot phai vao Sound Db > Mo.
+    Ban macOS cua Sound dB dang tam dung phat trien: cask giu o 26.12.0101, khong nhan ban moi.
+    Ban macOS chua ky bang chung thu Apple Developer. Lan dau mo: chuot phai vao Sound dB > Mo.
     Kiem chung nguon goc: gh attestation verify <tep> -R tsumind-org/sound-db
   EOS
 end

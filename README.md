@@ -22,7 +22,7 @@ brew install --cask tsumind-org/tap/sound-db
 | --- | --- | --- |
 | `tsufiles` | [TsuFiles](https://files.tsumind.com) - chuyển đổi tệp ngoại tuyến 260+ định dạng | Apple Silicon và Intel; kèm lệnh `tsufiles`. Giữ ở 2.4.1-vn.1 |
 | `lotus-share` | [Lotus Share](https://lotus.tsumind.com) - gửi tệp trong mạng nội bộ, không cần Internet | macOS 12 trở lên |
-| `sound-db` | Sound Db - máy đo âm thanh: dB, phổ FFT, dải octave, cao độ | macOS 12 trở lên |
+| `sound-db` | Sound dB - máy đo âm thanh: dB, phổ FFT, dải octave, cao độ | macOS 12 trở lên |
 
 Cập nhật: `brew upgrade --cask`. Gỡ: `brew uninstall --cask <tên>`.
 
